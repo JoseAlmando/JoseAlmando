@@ -1,6 +1,8 @@
 # José Almando Dominique
 
-Me llamo José Almando Dominique Yan, tengo 19 años de edad y vivo en República Dominicana. Soy estudiante de desarrollo de software en el Instituto Tecnológico de las Américas (ITLA). Bachiller técnico en desarrollo de software. Me gusta ser social, ya que a través de eso puedo aprender muchas cosas nuevas.  Me considero una persona responsable, ya que la responsabilidad habla mucho de las personas.
+Ingeniero de software full stack, especializado en backend. Integro y modernizo sistemas con C#/.NET, Java, SQL Server y Oracle, y en el frontend trabajo con Angular, Vue.js y Nuxt.js. Vivo en Santo Domingo, República Dominicana.
+
+:globe_with_meridians: **[jdominique.dev](https://jdominique.dev)**: mi experiencia, proyectos, blog y CV.
 
 ***
 ## :computer: Habilidades profesionales
@@ -8,7 +10,11 @@ Me llamo José Almando Dominique Yan, tengo 19 años de edad y vivo en Repúblic
 - JavaScript
 - Python
 - C#
+- .NET
+- Java
 - TypeScript
+- Angular
+- Vue.js
 - SQL
 
 ## :boy: Habilidades personales
@@ -22,16 +28,11 @@ Me llamo José Almando Dominique Yan, tengo 19 años de edad y vivo en Repúblic
 
 ## :mailbox_with_no_mail: Contactos 
 
+- [Web](https://jdominique.dev)
+- [LinkedIn](https://www.linkedin.com/in/josealmando)
 - [Twitter](https://twitter.com/j_almando1)
 - [Instagram](https://www.instagram.com/j.almando/)
 - [Gmail](mailto:josea.dominique01@gmail.com)
-
-## :chart_with_upwards_trend:  Estadisticas - Github
-![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=JoseAlmando&show_icons=true&theme=tokyonight) 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JoseAlmando&layout=compact&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
-
-
-
 
 ***
 <!--
